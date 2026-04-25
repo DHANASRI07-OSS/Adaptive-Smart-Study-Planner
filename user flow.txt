@@ -1,0 +1,15 @@
+Open the app
+↓
+Login or Sign up
+↓
+View dashboard
+↓
+Add study tasks
+↓
+Mark tasks as completed or skipped
+↓
+System evaluates performance
+↓
+Next day plan is adjusted automatically
+↓
+User follows updated schedule

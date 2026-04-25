@@ -1,0 +1,9 @@
+Name: sri
+
+Age: 20
+
+Occupation: Engineering Student
+
+Rahul often creates study plans but fails to complete them fully. When tasks pile up, he feels demotivated and eventually stops following the schedule.
+
+He needs a simple and flexible app that adjusts his study plan based on what he actually completes each day.
